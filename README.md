@@ -65,7 +65,7 @@ The raw files are not included in this repository. To reproduce the project:
 
 ## Data quality
 
-All six raw tables were checked for missing values, duplicates, value ranges and relationships. No issues requiring correction were found. See [data_quality_findings.md](docs/data_quality_findings.md).
+All six raw tables were checked for missing values, duplicates, value ranges and relationships. No issues requiring correction were found. See [data_quality_findings.md](documentation/data_quality_findings.md).
 
 ## Author
 
