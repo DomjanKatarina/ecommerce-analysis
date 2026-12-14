@@ -1,0 +1,38 @@
+# Diagram-generation script (not needed by readers, keep ERD.png only)
+documentation/scripts/
+
+# SQL Server database files
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.trn
+
+# Raw data (download from Maven Analytics instead)
+data/raw/*
+!data/raw/.gitkeep
+
+# Power BI cache / local settings
+*.pbix.bak
+.pbi/localSettings.json
+.pbi/cache.abf
+**/.pbi/cache.abf
+
+# SSMS / Visual Studio
+*.ssmssqlproj.user
+*.suo
+*.user
+.vs/
+bin/
+obj/
+
+# Secrets and connection strings
+.env
+*.secret
+connection*.txt
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
